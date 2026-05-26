@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Paradise Resort</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Paradise Resort</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+<style>
+    header{
+            background: linear-gradient(to right, #0077b6, #0077b6);
+            color:white;
+            text-align:center;
+            padding:20px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        nav ul{
+            list-style:none;
+            padding:0;
+            margin-top:15px;
+        }
+
+        nav ul li{
+            display:inline;
+            margin:0 15px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#ffeb3b;
+        }
+</style>
+</header>
+
+
+
+<main>
+     <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h2>Welcome to Paradise Resort</h2>
+
+            <p>
+                Relax and enjoy the beauty of nature, comfort, and unforgettable experiences.
+            </p>
+
+            <button class="btn" onclick="changeColor()">
+                Change Background Color
+            </button>
+
+        </div>
+
+    </section>
+    <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="section">
+
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <!-- Pools -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Pools and Beach">
+
+                <h3>Pools and Beach</h3>
+
+                <p>
+                    Enjoy the resort’s clean swimming pools and beautiful beach area,
+                    perfect for relaxation and recreation with family and friends.
+                </p>
+
+            </div>
+
+            <!-- Kitchen -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" alt="Kitchen">
+
+                <h3>Kitchen</h3>
+
+                <p>
+                    Our kitchen serves delicious meals, snacks, and refreshing beverages
+                    prepared fresh for guests during their stay.
+                </p>
+
+            </div>
+
+            <!-- Rooms -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" alt="Rooms">
+
+                <h3>Rooms</h3>
+
+                <p>
+                    Relax in our cozy and comfortable rooms designed to provide guests
+                    with a peaceful and enjoyable overnight stay.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section id="gallery" class="section">
+
+        <h2>Gallery</h2>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Beach">
+
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267" alt="Room">
+
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de" alt="Kitchen">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Resort">
+
+            <img src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2" alt="Pool">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Vacation">
+
+        </div>
+
+    </section>
+
+
+    <!-- ===== STAFF SECTION ===== -->
+    <section id="staff">
+
+        <h2>Our Staff</h2>
+
+        <div class="staff-container">
+
+            <div class="staff-card">
+                <h3>Walter John De la Cruz</h3>
+                <p>Resort Manager</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>Alexandrea Mata</h3>
+                <p>Front Desk Receptionist</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>Christian Lloyd Grandeza</h3>
+                <p>Kitchen Staff</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>Aries Diaz</h3>
+                <p>Chef</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>Emmanuel Espina</h3>
+                <p>Lifeguard</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>Marilou Amonoy</h3>
+                <p>Housekeeping Staff</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>Mary Lyn Manghino</h3>
+                <p>Maintenance Staff</p>
+            </div>
+
+            <div class="staff-card">
+                <h3>John Mark Arbis</h3>
+                <p>Security Guard</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+    <h2>Watch Our Resort Tour</h2>
+
+    <div style="text-align:center; margin-top:15px;">
+        
+        <a href="https://www.youtube-nocookie.com/embed/QJeRAWi1l5Q" target="_blank">
+            
+            <img 
+                src="https://img.youtube.com/vi/QJeRAWi1l5Q/hqdefault.jpg" 
+                alt="Resort Tour Thumbnail"
+                style="width:80%; max-width:600px; border-radius:15px; box-shadow:0 4px 10px rgba(0,0,0,0.3); cursor:pointer;"
+            >
+
+        </a>
+
+        <p style="margin-top:10px;">Click the image to watch our resort tour</p>
+    </div>
+</section>
+
+    <button onclick="changeColor()">Change Background Color</button>
+</main>
+
+<footer>
+    <p>&copy; 2026 Son's Paradise Resort</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html> 
